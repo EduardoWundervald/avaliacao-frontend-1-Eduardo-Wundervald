@@ -14,7 +14,7 @@
    -------------------------------------------------------------------------- */
 @font-face {
     font-family: "Unbounded";
-    src: url("fonts/Unbounded-Bold.ttf") format("truetype");
+    src: url("../fonts/Unbounded-Bold.ttf") format("truetype");
     font-weight: 700;
     font-style: normal;
     font-display: swap;
@@ -40,7 +40,7 @@ body {
 
 header img {
     display: block;
-    margin: 75px auto 0 auto;
+    margin: 75px 0 0 360px;
 }
 
 /* --------------------------------------------------------------------------
@@ -79,6 +79,7 @@ a {
     line-height: 66px;
     border-radius: 36px;
     margin: 40px auto;
+    display: block;
 }
 
 a:hover {
