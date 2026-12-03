@@ -54,7 +54,7 @@
                 </fieldset>
                 <fieldset>
                     <legend>Perfil da Aplicação e Preferências</legend>
-                    <label for="infrastructureScale">Porte da Infraestrutura: </label><br>
+                    <span>Porte da Infraestrutura: </span><br>
                     <input type="radio" id="pequeno" name="infrastructureScale" value="Pequeno">
                     <label for="pequeno">Pequeno</label><br>
                     <input type="radio" id="medio" name="infrastructureScale" value="Médio">
@@ -63,7 +63,7 @@
                     <label for="corporativo">Corporativo</label><br>
 
                     <label for="stateHeadquarters">Estado da Sede: </label>
-                    <select name="stateHeadquarters">
+                    <select id="stateHeadquarters" name="stateHeadquarters">
                         <option value="naoinformado" selected >Selecione...</option>
                         <option value="santacatarina">Santa Catarina</option>
                         <option value="riodejaneiro">Rio de Janeiro</option>
@@ -82,7 +82,7 @@
                     <label for="themeColor">Cor do tema: </label>
                     <input type="color" id="themeColor" name="themeColor">
                     <br>
-                    <label for="alertChannels">Canais de Alerta: </label><br>
+                    <span>Canais de Alerta: </span><br>
                     <input type="checkbox" id="channel1" name="channel1" value="E-mail">
                     <label for="channel1">E-mail</label>
                     <input type="checkbox" id="channel2" name="channel2" value="Telegram">
